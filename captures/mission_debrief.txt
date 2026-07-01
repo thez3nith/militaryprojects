@@ -1,0 +1,18 @@
+==================================================
+FRS-7 MISSION DEBRIEF — 2026-07-02T00:18:12.619608
+Duration:        57.6s
+Max contacts:    0
+Unique IDs:      0
+Screenshots:     1
+Detection log:   captures\detection_log.csv
+==================================================
+
+==================================================
+FRS-7 MISSION DEBRIEF â€” 2026-07-02T00:28:44.594741
+Duration:        118.3s
+Max contacts:    0
+Unique IDs:      0
+Screenshots:     0
+Detection log:   captures\detection_log.csv
+==================================================
+
